@@ -377,7 +377,7 @@ order to load the dependencies, exit `R`, load the `udunits` and `gdal`
 modules, and try installing `sf` again:
 
 ``` none
-$ ml physics geos/3.13.1 udunits/2.2.26 gdal/3.10.2 proj/9.5.1
+$ ml physics geos/3.13.1 udunits/2.2.26 gdal/3.10.2 proj/9.5.1 cmake
 $ ml R/4.4.2
 $ R
 > install.packages("sf")
