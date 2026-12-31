@@ -1,3 +1,5 @@
 [build]
+    # GitHub Pages serves production. Netlify skips builds when ignore exits 0.
+    ignore = 'test "$CONTEXT" != deploy-preview'
     command = "mkdocs build"
     publish = "site"
