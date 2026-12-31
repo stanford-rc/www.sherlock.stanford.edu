@@ -103,7 +103,7 @@ Pre-built containers can be obtained from a variety of sources. For instance:
 * [DockerHub][url_docker_hub] contains containers for various software
   packages, which can be [directly used with
   Apptainer][url_apptainer_docker],
-* the [NVIDIA GPU Cloud](https://ngc.nvidia.com/signin/email) registry for
+* the [NVIDIA GPU Cloud][url_ngc] registry for
   GPU-optimized containers,
 * many individual projects contain specific instructions for installation via
   Docker and/or Apptainer, and may provide pre-built images in other
@@ -425,7 +425,7 @@ the [Apptainer documentation][url_apptainer_build].
 [url_ngc]:              //catalog.ngc.nvidia.com/
 [url_openfoam]:         //openfoam.org/
 [url_ngc_auth]:         //docs.nvidia.com/ngc/latest/ngc-user-guide.html
-[url_namd]:             //www.ks.uiuc.edu/Research/namd/
+[url_namd]:             //catalog.ngc.nvidia.com/orgs/hpc/-/containers/namd/2.12-171025
 
 [url_modules]:          ../modules.md
 [url_gpu_job]:          ../../user-guide/gpu.md#submitting-a-gpu-job
